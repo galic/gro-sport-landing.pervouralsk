@@ -49,9 +49,9 @@
             </button>
 
             <div class="city-select__list" id="citySelectList" role="listbox" aria-label="Выбор филиала">
-              <a href="https://grosport.ru" class="city-select__item" role="option" rel="noopener" aria-selected="false" title="перейти на сайт головного филиала в Екатеринбурге">Екатеринбург</a>
-              <a href="#hero" class="city-select__item is-current" role="option" aria-selected="true"
-                >Первоуральск</a>
+              <a href="https://grosport.ru" class="city-select__item" role="option" rel="noopener" aria-selected="false"
+                title="перейти на сайт головного филиала в Екатеринбурге">Екатеринбург</a>
+              <a href="#hero" class="city-select__item is-current" role="option" aria-selected="true">Первоуральск</a>
             </div>
           </div>
         </div>
@@ -323,8 +323,7 @@
         <div class="trainers__grid">
           <article class="trainer-card">
             <div class="trainer-card__photo">
-              <img src="images/trainer1.jpg" alt="Дмитрий Ильин — Тренер группы взрослых"
-                loading="lazy">
+              <img src="images/trainer1.jpg" alt="Дмитрий Ильин — Тренер группы взрослых" loading="lazy">
             </div>
             <div class="trainer-card__body">
               <h3 class="trainer-card__name">Дмитрий Ильин</h3>
@@ -334,7 +333,8 @@
                 <li>Более 20 лет в спорте, призер и участник областных и всероссийских соревнований</li>
                 <li>Сертифицированный тренер по бегу академии rocket sinze</li>
                 <li>Инструктор АФК и ЛФК</li>
-                <li>5 лет преподавательского стажа в области физической культуры и спорта (средняя школа , ДЮСШ). Опыт работы с взрослыми и детьми от 3х лет</li>
+                <li>5 лет преподавательского стажа в области физической культуры и спорта (средняя школа , ДЮСШ). Опыт
+                  работы с взрослыми и детьми от 3х лет</li>
               </ul>
               <!-- <a href="https://vk.com/artem_rozhin" class="trainer-card__link" target="_blank" rel="noopener">Профиль
                 ВКонтакте &rarr;</a> -->
@@ -350,14 +350,15 @@
               <p class="trainer-card__role">Тренер детской группы</p>
               <ul class="trainer-card__list">
                 <li>Мастер спорта России по лыжным гонкам</li>
-                <li>Победитель и призер Первенства России, победитель и призер Чемпионатов и Первенства Уральского федерального округа, победитель и призер Чемпионатов и Первенства Свердловской области</li>
+                <li>Победитель и призер Первенства России, победитель и призер Чемпионатов и Первенства Уральского
+                  федерального округа, победитель и призер Чемпионатов и Первенства Свердловской области</li>
                 <li>Образование: тренер по лыжному спорту</li>
               </ul>
               <!-- <a href="https://vk.ru/zoo_om_ski" class="trainer-card__link" target="_blank" rel="noopener">Профиль
                 ВКонтакте &rarr;</a> -->
             </div>
           </article>
-<!-- 
+          <!-- 
           <article class="trainer-card">
             <div class="trainer-card__photo">
               <img src="images/trainer3.jpg" alt="Елена Давгуль — тренер младшей детской группы" loading="lazy">
@@ -575,8 +576,9 @@
           </article> -->
         </div>
 
-        <a href="https://gro-sport.ru/ski-school" class="school__cta" target="_blank" rel="noopener">Посмотреть все
-          абонементы</a>
+        <a href="#form" class="school__cta" rel="noopener">
+          Посмотреть все абонементы
+        </a>
       </div>
     </section>
 
@@ -723,9 +725,8 @@
       <div class="container form-section__inner">
         <div class="form-section__info">
           <span class="section__eyebrow">Заявка</span>
-          <h2 class="section__title">Оставьте заявку<br>на <span class="accent">обратный звонок</span></h2>
-          <p class="form-section__text">Мы свяжемся с вами в ближайшее время, подберём программу тренировок и ответим на
-            все вопросы.</p>
+          <h2 class="section__title">Записаться на<br><span class="accent">пробную тренировку</span></h2>
+          <p class="form-section__text">После отправки заявки мы свяжемся с вами, ответим на вопросы и запишем на тренировку.</p>
           <div class="form-section__contacts">
             <a href="tel:+79221810881" class="form-section__contact">
               <span class="form-section__contact-label">Телефон</span>
@@ -756,23 +757,11 @@
             <input class="form__input" type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
             <span class="form__error">Введите корректный номер телефона</span>
           </div>
-          <div class="form__field">
-            <label class="form__label" for="direction">Интересующее направление</label>
-            <select class="form__input form__select" id="direction" name="direction">
-              <option value="Лыжная школа">Лыжная школа</option>
-              <option value="Марафонская команда">Марафонская команда</option>
-              <option value="Лыжный сервис">Лыжный сервис</option>
-              <option value="Соревнования">Соревнования</option>
-              <option value="Спортивные сборы">Спортивные сборы</option>
-              <option value="Прокат лыж">Прокат лыж</option>
-              <option value="Магазин">Магазин</option>
-            </select>
-          </div>
           <label class="form__agree">
-            <input type="checkbox" id="agree" checked>
+            <input type="checkbox" id="agree">
             <span>Я соглашаюсь с <a href="#" class="form__link">политикой конфиденциальности</a></span>
           </label>
-          <button type="submit" class="btn btn--accent btn--lg btn--block">Отправить заявку</button>
+          <button type="submit" class="btn btn--accent btn--lg btn--block" disabled>Отправить заявку</button>
           <p class="form__success" id="formSuccess" hidden>Данные успешно отправлены. Спасибо! Мы свяжемся с вами в
             ближайшее время.</p>
         </form>

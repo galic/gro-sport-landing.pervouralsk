@@ -146,6 +146,21 @@
   /* ---------- Форма заявки (демо, без бэкенда) ---------- */
   var form = document.getElementById('leadForm');
   var success = document.getElementById('formSuccess');
+  var agreeInput = document.getElementById('agree');
+  var submitBtn = form.querySelector('[type="submit"]');
+  var submitLabel = submitBtn.textContent;
+
+  /* Кнопка отправки активна только при отмеченном чекбоксе согласия */
+  function syncSubmitState() {
+    submitBtn.disabled = !agreeInput.checked;
+  }
+
+  agreeInput.addEventListener('change', function () {
+    agreeInput.closest('.form__agree').classList.remove('invalid');
+    syncSubmitState();
+  });
+
+  syncSubmitState();
 
   function validateField(field) {
     var wrapper = field.closest('.form__field');
@@ -203,8 +218,7 @@
       return;
     }
 
-    var submitBtn = form.querySelector('[type="submit"]');
-    var agree = document.getElementById('agree').checked;
+    var agree = agreeInput.checked;
     submitBtn.disabled = true;
     submitBtn.textContent = 'Отправка...';
 
@@ -214,7 +228,6 @@
       body: JSON.stringify({
         name: document.getElementById('name').value.trim(),
         phone: phoneInput.value.trim(),
-        direction: document.getElementById('direction').value,
         agree: agree,
         website: document.getElementById('website')
           ? document.getElementById('website').value
@@ -227,6 +240,7 @@
     }).then(function (result) {
       if (result.res.ok && result.data.ok) {
         form.reset();
+        syncSubmitState();
         success.textContent = result.data.message || 'Данные успешно отправлены. Спасибо! Мы свяжемся с вами в ближайшее время.';
         success.hidden = false;
       } else {
@@ -248,8 +262,8 @@
     }).catch(function () {
       alert('Не удалось подключиться к серверу. Попробуйте ещё раз.');
     }).finally(function () {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Отправить заявку';
+      submitBtn.textContent = submitLabel;
+      syncSubmitState();
       setTimeout(function () { success.hidden = true; }, 6000);
     });
   });
